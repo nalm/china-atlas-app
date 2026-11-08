@@ -1,0 +1,273 @@
+import { CityInfo } from '../types/atlas';
+import { cap, person, ev, kor } from './helpers';
+
+// ① 화베이 (7) + ② 둥베이 (4)
+export const CITIES_NORTH: CityInfo[] = [
+  {
+    id: 'beijing', nameKo: '베이징', nameHanja: '北京', pinyin: 'Běijīng',
+    regionId: 'huabei', divisionId: 'beijing', divisionNameKo: '베이징', divisionNameHanja: '北京市', divisionType: '직할시',
+    populationMan: 2189, populationText: '약 2,189만 명', coord: [116.4, 39.9],
+    nickname: '천년 제국의 수도 · 중화인민공화국의 수도', isCapitalOfDivision: true, ancientCapitalBadge: '중국 4대 고도',
+    capitals: [
+      cap('연(燕)', 'spring-autumn', '춘추전국시대 연나라의 도읍', '계(薊)'),
+      cap('요(遼)', 'song-yuan', '요나라의 5경 중 하나인 배도(陪都)', '남경(南京)'),
+      cap('금(金)', 'song-yuan', '1153년 해릉왕이 천도한 금의 수도', '중도(中都)', '1153~1215'),
+      cap('원(元)', 'yuan-ming-qing', '쿠빌라이가 건설한 세계 제국의 수도', '대도(大都)', '1272~1368'),
+      cap('명(明)', 'yuan-ming-qing', '영락제가 난징에서 천도, 자금성 완공', '북경(北京)', '1421~1644'),
+      cap('청(淸)', 'yuan-ming-qing', '입관 후 268년간 제국의 수도', '경사(京師)', '1644~1912'),
+      cap('중화인민공화국', 'modern', '1949년 10월 1일 톈안먼에서 건국 선포', '북경(北京)', '1949~현재'),
+    ],
+    historicalRoleSummary: '요·금·원·명·청을 거치며 약 800년간 제국의 수도였고, 오늘날 중국의 정치·문화 중심지입니다. 유목 세력과 농경 세력이 만나는 경계에 자리해 만리장성과 대운하가 모이는 전략 요충지였습니다.',
+    historicalEvents: [
+      ev('1406~1420', '자금성 건설', '영락제가 세계 최대 규모의 목조 궁궐 자금성을 지었습니다.'),
+      ev('1919', '5·4 운동', '베이징대 학생들이 주도한 반제국주의·신문화 운동이 일어났습니다.'),
+      ev('1949', '중화인민공화국 건국', '마오쩌둥이 톈안먼 성루에서 건국을 선포했습니다.'),
+      ev('2008 / 2022', '하계·동계 올림픽 개최', '세계 최초로 하계·동계 올림픽을 모두 개최한 도시입니다.'),
+    ],
+    famousPeople: [
+      person('강희제', '康熙帝', '청', '청 4대 황제', '활동·통치', '61년간 재위하며 강건성세를 연 황제로, 자금성에서 제국을 다스렸습니다.'),
+      person('라오서', '老舍', '근현대', '소설가·극작가', '출생', '베이징 만주족 가정 출신으로 『낙타상자』, 『찻집』에서 베이징 서민의 삶을 그렸습니다.'),
+      person('메이란팡', '梅蘭芳', '근현대', '경극 배우', '출생', '베이징에서 태어난 경극 4대 명단(名旦)의 으뜸입니다.'),
+      person('푸이', '溥儀', '청·근현대', '청 마지막 황제', '출생', '베이징 순친왕부에서 태어나 세 살에 자금성에서 즉위했습니다.'),
+    ],
+    characteristicsSummary: '중국의 정치·외교·문화·교육 중심지입니다. 베이징대·칭화대가 있고, 중관춘을 중심으로 첨단 IT·AI 산업이 모여 있습니다.',
+    keyIndustries: ['정보통신·AI (중관춘)', '금융·본사 경제', '문화·관광', '교육·연구'],
+    landmarks: ['자금성(고궁박물원)', '만리장성(바다링·무톈위)', '톈안먼 광장', '이화원', '천단'],
+    koreanHistory: [
+      kor('항일 독립운동', '이육사 순국지', '1944', '시인 이육사가 베이징 일본 영사관 감옥에서 순국했습니다.'),
+      kor('전근대 한중교류', '조선 연행사의 목적지', '조선 후기', '박지원(『열하일기』)·홍대용 등 연행사가 베이징에서 서양 문물과 청의 학문을 접했습니다.'),
+    ],
+  },
+  {
+    id: 'tianjin', nameKo: '톈진', nameHanja: '天津', pinyin: 'Tiānjīn',
+    regionId: 'huabei', divisionId: 'tianjin', divisionNameKo: '톈진', divisionNameHanja: '天津市', divisionType: '직할시',
+    populationMan: 1386, populationText: '약 1,386만 명', coord: [117.2, 39.13],
+    nickname: '천자의 나루터 · 베이징의 바다 관문', isCapitalOfDivision: true,
+    capitals: [],
+    historicalRoleSummary: '명 영락제가 ‘천자가 건넌 나루터(天津)’라는 이름을 내렸습니다. 대운하와 바다가 만나는 수도의 물류 관문이었고, 근대에는 9개국 조계가 들어선 개항장이었습니다.',
+    historicalEvents: [
+      ev('1404', '톈진위 설치', '명 영락제가 군사 거점 톈진위를 설치하고 성을 쌓았습니다.'),
+      ev('1858~1860', '톈진 조약과 개항', '제2차 아편전쟁 뒤 개항되어 영국·프랑스·일본 등 9개국 조계가 생겼습니다.'),
+      ev('1895', '샤오잔 신식 군대 훈련', '위안스카이가 샤오잔에서 북양 신군을 훈련했습니다.'),
+    ],
+    famousPeople: [
+      person('곽원갑', '霍元甲', '청말', '무술가', '출생', '톈진 징하이 출신으로 정무체육회를 세운 무술가입니다. 영화 『무인 곽원갑』의 주인공입니다.'),
+      person('차오위', '曹禺', '근현대', '극작가', '출생', '톈진에서 태어나 현대 중국 연극의 걸작 『뇌우』를 썼습니다.'),
+      person('저우언라이', '周恩來', '근현대', '초대 총리', '활동·통치', '톈진 난카이 학교에서 공부하며 5·4 운동에 참여했습니다.'),
+    ],
+    characteristicsSummary: '중국 북방 최대의 국제 무역항입니다. 유럽풍 조계 건축(우다다오)과 빈하이 신구의 항공우주·첨단 제조 산업으로 알려져 있습니다.',
+    keyIndustries: ['항만·물류 (톈진항)', '항공우주 (에어버스 조립)', '석유화학', '첨단 제조'],
+    landmarks: ['우다다오(5대 거리)', '이탈리아 풍경구', '톈진의 눈 관람차', '구문화가'],
+  },
+  {
+    id: 'shijiazhuang', nameKo: '스자좡', nameHanja: '石家莊', pinyin: 'Shíjiāzhuāng',
+    regionId: 'huabei', divisionId: 'hebei', divisionNameKo: '허베이', divisionNameHanja: '河北省', divisionType: '성(省)',
+    populationMan: 1040, populationText: '약 1,040만 명', coord: [114.51, 38.04],
+    nickname: '철도가 만든 도시 · 중국의 약도(藥都)', isCapitalOfDivision: true, ancientCapitalBadge: '역대 왕조·정권 수도',
+    capitals: [
+      cap('중산국(中山國)', 'spring-autumn', '전국시대 중산국의 영역(평산·영수 일대)'),
+      cap('후연(後燕)', 'three-kingdoms', '오호십육국 시대 후연의 도읍 중산(정딩 인근)', '중산(中山)'),
+    ],
+    historicalRoleSummary: '20세기 초까지 작은 마을이었으나 베이징-한커우, 정딩-타이위안 철도가 교차하며 급성장했습니다. 관할 정딩현은 조자룡의 고향이자 천년 고성입니다.',
+    historicalEvents: [
+      ev('1907', '철도 교차점 형성', '정타이 철도 개통으로 화북 교통 요지가 되었습니다.'),
+      ev('1948~1949', '시바이포 지휘부', '중국공산당 중앙이 시바이포에서 국공내전 3대 전역을 지휘했습니다.'),
+    ],
+    famousPeople: [
+      person('조운(조자룡)', '趙雲', '삼국', '촉한 명장', '출생', '상산 진정(현 스자좡 정딩) 출신으로, 장판파에서 유선을 구한 일화로 유명합니다.'),
+      person('마오쩌둥', '毛澤東', '근현대', '중국공산당 지도자', '활동·통치', '베이징 입성 직전 시바이포에서 공산당 중앙을 이끌었습니다.'),
+    ],
+    characteristicsSummary: '화북 철도 물류 허브이자 중국 최대 규모의 제약·바이오 산업 기지입니다. 정딩 고성의 융싱사 등 문화유산도 많습니다.',
+    keyIndustries: ['제약·바이오', '철도 물류', '섬유·장비 제조'],
+    landmarks: ['정딩 고성·융싱사', '자오저우교(조주교, 인근 자오현)', '시바이포 기념관'],
+  },
+  {
+    id: 'baoding', nameKo: '바오딩', nameHanja: '保定', pinyin: 'Bǎodìng',
+    regionId: 'huabei', divisionId: 'hebei', divisionNameKo: '허베이', divisionNameHanja: '河北省', divisionType: '성(省)',
+    populationMan: 940, populationText: '약 940만 명', coord: [115.46, 38.87],
+    nickname: '베이징의 남쪽 관문 · 직례총독의 도시', isCapitalOfDivision: false, ancientCapitalBadge: '역대 왕조·정권 수도',
+    capitals: [
+      cap('연(燕)', 'spring-autumn', '전국시대 연나라의 하도(下都, 이현 일대)', '연하도(燕下都)'),
+      cap('청 직례성 성도', 'yuan-ming-qing', '청대 수도권(직례성) 총독부가 있던 곳', '보정부(保定府)'),
+    ],
+    historicalRoleSummary: '‘수도를 지켜 안정시킨다(保衛大都 安定天下)’는 뜻의 이름처럼 베이징의 남쪽을 지키는 군사 요충지였습니다. 청대에는 직례총독부가, 근대에는 바오딩 육군군관학교가 있었습니다.',
+    historicalEvents: [
+      ev('기원전 227', '형가의 진시황 암살 시도', '연 태자 단이 역수(易水) 가에서 형가를 떠나보냈습니다(“바람은 소소하고 역수는 차갑구나”).'),
+      ev('1912~1923', '바오딩 육군군관학교', '근대 중국 최초의 정규 육군사관학교로, 많은 장군을 배출했습니다.'),
+      ev('2017', '슝안신구 지정', '관할 지역에 국가급 미래 신도시 슝안신구가 지정되었습니다.'),
+    ],
+    famousPeople: [
+      person('유비', '劉備', '삼국', '촉한 건국 황제', '출생', '탁군 탁현(현 바오딩 관할 줘저우) 출신입니다. 도원결의의 무대입니다.'),
+      person('장비', '張飛', '삼국', '촉한 명장', '출생', '유비와 같은 탁군 출신으로 도원결의의 주인공입니다.'),
+      person('궈징징', '郭晶晶', '현대', '다이빙 올림픽 챔피언', '출생', '바오딩 출신으로 올림픽 금메달 4개를 딴 ‘다이빙 여왕’입니다.'),
+    ],
+    characteristicsSummary: '베이징·톈진·슝안을 잇는 수도권 핵심 도시입니다. 창청자동차 본사와 신재생에너지(태양광) 산업이 있습니다.',
+    keyIndustries: ['자동차 (창청자동차)', '태양광·신재생에너지', '슝안신구 개발'],
+    landmarks: ['직례총독부', '바이양뎬 호수', '청서릉(청 황릉)', '예싼포(야삼파) 경관'],
+  },
+  {
+    id: 'taiyuan', nameKo: '타이위안', nameHanja: '太原', pinyin: 'Tàiyuán',
+    regionId: 'huabei', divisionId: 'shanxi', divisionNameKo: '산시(山西)', divisionNameHanja: '山西省', divisionType: '성(省)',
+    populationMan: 430, populationText: '약 430만 명', coord: [112.55, 37.87],
+    nickname: '용성(龍城) · 당 왕조 발흥지', isCapitalOfDivision: true, ancientCapitalBadge: '역대 왕조·정권 수도',
+    capitals: [
+      cap('조(趙)', 'spring-autumn', '전국시대 조나라 초기 도읍', '진양(晉陽)'),
+      cap('북제(北齊) 별도', 'three-kingdoms', '북제의 별도(副都)로 실질적 권력 중심', '진양'),
+      cap('당(唐) 북도', 'sui-tang', '당 왕조 발상지로 ‘북도(北都)’로 우대', '북도(北都)'),
+      cap('후당·후진·후한·북한', 'song-yuan', '오대십국 시기 여러 정권의 근거지·수도', '진양'),
+    ],
+    historicalRoleSummary: '2,500년 역사의 군사 요새로 ‘용성’이라 불립니다. 당 고조 이연과 태종 이세민이 이곳에서 군사를 일으켜 당을 세웠습니다. 청대에는 중국 금융을 이끈 진상(晉商)의 본거지였습니다.',
+    historicalEvents: [
+      ev('617', '이연·이세민 거병', '진양에서 군사를 일으켜 장안을 점령하고 당을 세웠습니다.'),
+      ev('979', '진양성 파괴', '송 태종이 북한을 멸망시키고 진양성을 불태웠습니다.'),
+      ev('청대', '진상(산시 상인)과 표호', '중국 최초의 은행격인 표호(票號)를 운영한 진상이 활약했습니다(인근 핑야오).'),
+    ],
+    famousPeople: [
+      person('이세민(당 태종)', '李世民', '당', '당 2대 황제', '거병·건국', '타이위안에서 아버지 이연과 거병해 당 건국을 주도했습니다.'),
+      person('적인걸', '狄仁傑', '당', '측천무후 시대 명재상', '출생', '타이위안 출신의 명재상이자 명판관입니다.'),
+      person('백거이', '白居易', '당', '시인', '출생', '본관이 타이위안인 당나라 대시인으로 『장한가』를 남겼습니다.'),
+    ],
+    characteristicsSummary: '석탄·에너지·특수강 중공업 도시이며 타이위안 위성발사센터가 있습니다. 진사(晉祠)와 인근 핑야오 고성 관광의 거점입니다.',
+    keyIndustries: ['석탄·에너지', '특수강 (타이강)', '항공우주 발사', '중장비'],
+    landmarks: ['진사(晉祠)', '쌍탑사', '핑야오 고성(인근)', '윈강석굴(다퉁, 성 내)'],
+  },
+  {
+    id: 'hohhot', nameKo: '후허하오터', nameHanja: '呼和浩特', pinyin: 'Hūhéhàotè',
+    regionId: 'huabei', divisionId: 'neimenggu', divisionNameKo: '내몽골', divisionNameHanja: '内蒙古自治区', divisionType: '자치구',
+    populationMan: 344, populationText: '약 344만 명', coord: [111.75, 40.84],
+    nickname: '푸른 도시(청성) · 중국 유업의 수도', isCapitalOfDivision: true, ancientCapitalBadge: '역대 왕조·정권 수도',
+    capitals: [
+      cap('투메드 몽골', 'yuan-ming-qing', '16세기 알탄 칸이 세운 몽골 투메드부의 중심 도시', '귀화성(歸化城)', '1572~'),
+    ],
+    historicalRoleSummary: '몽골어로 ‘푸른 도시’라는 뜻입니다. 알탄 칸이 세운 성곽 도시로, 유목과 농경 문명이 교차하고 티베트 불교가 몽골로 퍼지는 거점이었습니다.',
+    historicalEvents: [
+      ev('기원전 33', '왕소군 출새', '한 원제의 궁녀 왕소군이 흉노 선우에게 시집가 평화를 이뤘습니다. 소군묘가 있습니다.'),
+      ev('1572', '귀화성 건설', '알탄 칸이 명과 화친한 뒤 성을 쌓았습니다.'),
+      ev('1947', '내몽골 자치구 수립', '중국 최초의 성급 소수민족 자치구가 세워졌습니다(1952년 이후 수부).'),
+    ],
+    famousPeople: [
+      person('알탄 칸', '俺答汗', '명', '몽골 투메드부 칸', '거병·건국', '후허하오터(귀화성)를 건설하고 명과 교역 관계를 맺었습니다.'),
+      person('왕소군', '王昭君', '한', '중국 4대 미인', '활동·통치', '흉노와의 화친을 상징하는 인물로, 묘(청총)가 이곳에 있습니다.'),
+    ],
+    characteristicsSummary: '이리(伊利)·멍뉴(蒙牛) 본사가 있는 ‘중국 유업의 수도’입니다. 초원 관광과 풍력·태양광 에너지의 거점입니다.',
+    keyIndustries: ['유제품 (이리·멍뉴)', '데이터센터', '풍력·태양광'],
+    landmarks: ['대소사(大召寺)', '소군묘(청총)', '내몽골 박물원', '시라무런 초원(인근)'],
+  },
+  {
+    id: 'baotou', nameKo: '바오터우', nameHanja: '包頭', pinyin: 'Bāotóu',
+    regionId: 'huabei', divisionId: 'neimenggu', divisionNameKo: '내몽골', divisionNameHanja: '内蒙古自治区', divisionType: '자치구',
+    populationMan: 270, populationText: '약 270만 명', coord: [109.84, 40.66],
+    nickname: '녹성(鹿城) · 세계 희토류의 수도', isCapitalOfDivision: false,
+    capitals: [],
+    historicalRoleSummary: '몽골어로 ‘사슴이 있는 곳’이라는 뜻입니다. 황하 만곡부의 교역 거점이었고, 신중국 제1차 5개년 계획 때 내륙 철강·방위산업 기지로 육성되었습니다.',
+    historicalEvents: [
+      ev('1927', '바이윈어보 광산 발견', '지질학자 딩다오헝이 거대 철·희토류 광산을 발견했습니다.'),
+      ev('1950년대', '바오강(包鋼) 건설', '소련 지원으로 대형 철강기지가 세워졌습니다.'),
+    ],
+    famousPeople: [
+      person('딩다오헝', '丁道衡', '근현대', '지질학자', '활동·통치', '바이윈어보 광산을 발견해 바오터우 공업화의 기반을 놓았습니다.'),
+    ],
+    characteristicsSummary: '세계 최대 희토류 매장·가공 중심지(바이윈어보 광산)이자 내몽골 최대 공업 도시입니다.',
+    keyIndustries: ['희토류 채굴·가공', '철강 (바오강)', '방위산업·중장비'],
+    landmarks: ['우당자오(오당소) 라마 사원', '샹사완(울리는 모래만) 사막', '황하 만곡부'],
+  },
+
+  // ② 둥베이
+  {
+    id: 'shenyang', nameKo: '선양', nameHanja: '瀋陽', pinyin: 'Shěnyáng',
+    regionId: 'dongbei', divisionId: 'liaoning', divisionNameKo: '랴오닝', divisionNameHanja: '辽宁省', divisionType: '성(省)',
+    populationMan: 832, populationText: '약 832만 명', coord: [123.43, 41.8],
+    nickname: '청 왕조의 발상지 · 성경(盛京)', isCapitalOfDivision: true, ancientCapitalBadge: '역대 왕조·정권 수도',
+    capitals: [
+      cap('후금(後金)', 'yuan-ming-qing', '누르하치가 1625년 랴오양에서 천도', '성경(盛京)', '1625~1636'),
+      cap('청(淸) 초기', 'yuan-ming-qing', '홍타이지가 국호를 청으로 바꾼 수도. 입관 후 배도(陪都)', '성경(盛京)', '1636~1644'),
+    ],
+    historicalRoleSummary: '누르하치와 홍타이지가 청 제국의 기틀을 닦은 곳입니다(선양 고궁). 근대에는 만주사변이 일어났고, 봉천군벌 장쭤린·장쉐량의 본거지였습니다.',
+    historicalEvents: [
+      ev('1636', '청 건국과 병자호란', '홍타이지가 국호를 청으로 바꾸고 조선을 침공했습니다(병자호란).'),
+      ev('1928', '황구툰 사건', '일본 관동군이 장쭤린이 탄 열차를 폭파했습니다.'),
+      ev('1931', '9·18 만주사변', '류탸오후 사건을 구실로 일본이 만주를 침략했습니다.'),
+    ],
+    famousPeople: [
+      person('누르하치', '努爾哈赤', '명말', '후금 건국자(청 태조)', '거병·건국', '선양으로 천도해 성경을 건설했습니다.'),
+      person('홍타이지', '皇太極', '명말청초', '청 태종', '거병·건국', '선양에서 국호를 청으로 바꾸고 황제에 올랐습니다.'),
+      person('장쉐량', '張學良', '근현대', '동북군 사령관', '활동·통치', '선양 장씨수부에서 동북을 다스렸고, 훗날 시안 사건을 일으켰습니다.'),
+      person('궁리', '鞏俐', '현대', '영화배우', '출생', '선양 출신의 세계적인 배우입니다.'),
+    ],
+    characteristicsSummary: '동북 3성 최대의 경제·교통·기계장비 제조 도시입니다. 코리아타운 시타(西塔)가 있어 한국 교민이 많이 삽니다.',
+    keyIndustries: ['기계장비 제조', '항공기 (선양항공)', '자동차 (BMW 브릴리언스)', '물류'],
+    landmarks: ['선양 고궁', '청 소릉(북릉)·복릉(동릉)', '장씨수부', '9·18 역사박물관'],
+    koreanHistory: [
+      kor('전근대 한중교류', '소현세자·봉림대군 볼모지(심양관)', '1637~1645', '병자호란 뒤 소현세자와 봉림대군(효종)이 8년간 볼모로 머물렀습니다.'),
+    ],
+  },
+  {
+    id: 'dalian', nameKo: '다롄', nameHanja: '大連', pinyin: 'Dàlián',
+    regionId: 'dongbei', divisionId: 'liaoning', divisionNameKo: '랴오닝', divisionNameHanja: '辽宁省', divisionType: '성(省)',
+    populationMan: 491, populationText: '약 491만 명', coord: [121.61, 38.91],
+    nickname: '북방의 진주 · 랴오둥반도의 부동항', isCapitalOfDivision: false,
+    capitals: [],
+    historicalRoleSummary: '랴오둥반도 끝의 얼지 않는 항구로 러시아·일본이 차례로 조차했습니다. 관할 뤼순은 청일·러일전쟁의 격전지이고, 안중근 의사가 순국한 뤼순 감옥이 있습니다.',
+    historicalEvents: [
+      ev('1894 / 1904', '청일·러일전쟁 격전지', '뤼순항을 둘러싸고 두 차례 대규모 전투가 벌어졌습니다.'),
+      ev('1898~1945', '러시아·일본 조차', '러시아(달니)와 일본(관동주 대련)이 조차하며 근대 도시로 개발했습니다.'),
+    ],
+    famousPeople: [
+      person('안중근', '安重根', '대한제국', '독립운동가', '유배·순국·의거', '하얼빈 의거 후 뤼순 감옥에 수감되어 1910년 3월 26일 순국했습니다.'),
+      person('신채호', '申采浩', '근현대', '독립운동가·역사학자', '유배·순국·의거', '뤼순 감옥에서 옥고를 치르다 1936년 순국했습니다.'),
+    ],
+    characteristicsSummary: '해안 휴양 도시이자 동북 최대의 국제 무역항입니다. 조선·석유화학·소프트웨어 산업과 축구 도시로 유명합니다.',
+    keyIndustries: ['항만·물류', '조선·석유화학', '소프트웨어 아웃소싱', '관광'],
+    landmarks: ['싱하이 광장', '뤼순 감옥 구지', '바닷가 빈하이루', '라오후탄 해양공원'],
+    koreanHistory: [
+      kor('항일 독립운동', '안중근 의사 순국지 (뤼순 감옥)', '1910', '안중근 의사가 『동양평화론』을 집필하다 순국한 곳입니다.'),
+      kor('항일 독립운동', '신채호·이회영 순국지', '1932 / 1936', '이회영은 뤼순 경찰서에서, 신채호는 뤼순 감옥에서 순국했습니다.'),
+    ],
+  },
+  {
+    id: 'changchun', nameKo: '창춘', nameHanja: '長春', pinyin: 'Chángchūn',
+    regionId: 'dongbei', divisionId: 'jilin', divisionNameKo: '지린', divisionNameHanja: '吉林省', divisionType: '성(省)',
+    populationMan: 854, populationText: '약 854만 명', coord: [125.32, 43.82],
+    nickname: '중국의 디트로이트 · 자동차의 도시', isCapitalOfDivision: true, ancientCapitalBadge: '역대 왕조·정권 수도',
+    capitals: [
+      cap('만주국(괴뢰국)', 'modern', '일본이 세운 괴뢰국 만주국의 수도', '신징(新京)', '1932~1945'),
+    ],
+    historicalRoleSummary: '일본이 세운 괴뢰국 만주국의 수도 ‘신징’으로 계획 개발되었습니다. 신중국 제1호 자동차 공장(FAW)과 창춘영화제작소가 세워진 산업·영화 도시입니다.',
+    historicalEvents: [
+      ev('1932', '만주국 수립', '푸이를 집정으로 한 괴뢰국의 수도가 되었습니다.'),
+      ev('1953~1956', '제일자동차(FAW) 설립', '신중국 첫 트럭 ‘해방’이 생산되었습니다.'),
+    ],
+    famousPeople: [
+      person('푸이', '溥儀', '근현대', '만주국 황제', '활동·통치', '위만황궁에서 만주국 집정·황제로 있었습니다.'),
+    ],
+    characteristicsSummary: '중국 최대 자동차 그룹 FAW(이치·훙치) 본사와 고속철도 차량 제조, 광학·영화 산업이 모인 도시입니다.',
+    keyIndustries: ['자동차 (FAW·훙치)', '철도차량 (CRRC 창춘)', '광학·위성', '영화'],
+    landmarks: ['위만황궁 박물원', '징웨탄 국가삼림공원', '창춘 영화제작소 박물관'],
+  },
+  {
+    id: 'harbin', nameKo: '하얼빈', nameHanja: '哈爾濱', pinyin: 'Hā\'ěrbīn',
+    regionId: 'dongbei', divisionId: 'heilongjiang', divisionNameKo: '헤이룽장', divisionNameHanja: '黑龙江省', divisionType: '성(省)',
+    populationMan: 1001, populationText: '약 1,001만 명', coord: [126.53, 45.8],
+    nickname: '동방의 모스크바 · 얼음 도시(빙성)', isCapitalOfDivision: true, ancientCapitalBadge: '역대 왕조·정권 수도',
+    capitals: [
+      cap('금(金) 초기', 'song-yuan', '여진족 완안아골타가 세운 금나라 첫 수도(현 아청구)', '상경 회령부(上京會寧府)', '1115~1153'),
+    ],
+    historicalRoleSummary: '금나라 첫 수도 상경이 있던 곳입니다. 19세기 말 러시아의 동청철도 건설로 국제 도시가 되었고, 1909년 안중근 의사가 하얼빈역에서 이토 히로부미를 저격했습니다.',
+    historicalEvents: [
+      ev('1115', '금 건국', '완안아골타가 상경 회령부에서 금을 세웠습니다.'),
+      ev('1898', '동청철도 건설', '러시아가 철도 거점으로 도시를 건설했습니다.'),
+      ev('1909.10.26', '안중근 의사 의거', '하얼빈역에서 이토 히로부미를 처단했습니다.'),
+    ],
+    famousPeople: [
+      person('완안아골타', '完顏阿骨打', '금', '금 태조', '거병·건국', '상경 회령부를 수도로 금을 세우고 요를 무너뜨렸습니다.'),
+      person('안중근', '安重根', '대한제국', '독립운동가', '유배·순국·의거', '하얼빈역에서 이토 히로부미를 처단했습니다.'),
+      person('샤오훙', '蕭紅', '근현대', '소설가', '출생', '하얼빈 후란 출신으로 『후란하 이야기』를 썼습니다.'),
+    ],
+    characteristicsSummary: '성 소피아 성당과 중앙대가 등 러시아풍 건축이 남아 있습니다. 세계 최대 규모의 하얼빈 빙설제와 하얼빈 맥주로 유명합니다.',
+    keyIndustries: ['발전 설비·중공업', '식품 (하얼빈 맥주)', '빙설 관광', '항공 (하얼빈항공)'],
+    landmarks: ['성 소피아 성당', '중앙대가', '빙설대세계', '안중근 의사 기념관'],
+    koreanHistory: [
+      kor('항일 독립운동', '안중근 의사 하얼빈 의거', '1909', '하얼빈역 1번 플랫폼에 저격 지점 표시와 안중근 의사 기념관이 있습니다.'),
+    ],
+  },
+];
